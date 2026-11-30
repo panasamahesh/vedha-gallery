@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/vedha-gallery/static/css/main.40b02afb.css",
-    "main.js": "/vedha-gallery/static/js/main.fd3ff87f.js",
+    "main.js": "/vedha-gallery/static/js/main.c3759524.js",
     "static/media/veda-logo-spin.webp": "/vedha-gallery/static/media/veda-logo-spin.b6503c5eb4b0e5cdba06.webp",
     "index.html": "/vedha-gallery/index.html"
   },
   "entrypoints": [
     "static/css/main.40b02afb.css",
-    "static/js/main.fd3ff87f.js"
+    "static/js/main.c3759524.js"
   ]
 }
