@@ -1,14 +1,13 @@
 {
   "files": {
-    "main.css": "/vedha-gallery/static/css/main.45d17a72.css",
-    "main.js": "/vedha-gallery/static/js/main.f46082e2.js",
+    "main.css": "/vedha-gallery/static/css/main.982ef20c.css",
+    "main.js": "/vedha-gallery/static/js/main.1ba02032.js",
     "static/media/vedha-logo-ring.png": "/vedha-gallery/static/media/vedha-logo-ring.a39e1901d204f640e1b5.png",
     "static/media/vedha-logo-face.png": "/vedha-gallery/static/media/vedha-logo-face.cba2ba890be50b6e822d.png",
-    "static/media/vedha-logo-header.png": "/vedha-gallery/static/media/vedha-logo-header.757ec228f655aec5e1cd.png",
     "index.html": "/vedha-gallery/index.html"
   },
   "entrypoints": [
-    "static/css/main.45d17a72.css",
-    "static/js/main.f46082e2.js"
+    "static/css/main.982ef20c.css",
+    "static/js/main.1ba02032.js"
   ]
 }
